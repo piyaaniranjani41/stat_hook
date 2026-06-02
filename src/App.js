@@ -1,6 +1,9 @@
 import './App.css';
 import Navbar from './navbar.js'
+import textForm from './textform.js'
 import { useState } from 'react';
+import toggle from './toggle.js'
+import PropTypes from 'prop-types';
 
 function App() {
 
@@ -20,6 +23,7 @@ function App() {
   return (
     <>
       <Navbar title="Navbar" mode={mode} toggleMode={toggleMode}/>
+      <textForm />
     </>
   );
 }
